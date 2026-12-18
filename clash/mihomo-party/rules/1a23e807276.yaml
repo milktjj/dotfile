@@ -1,0 +1,8 @@
+prepend:
+  - DOMAIN,push.onorca.dev,🦊 PAOLUZ
+  - DOMAIN-SUFFIX,orca.dev,🎯 绕过代理
+  - DOMAIN-SUFFIX,onorca.dev,🎯 绕过代理
+  - DOMAIN-SUFFIX,cloudcode-pa.googleapis.com,🧲 海外AI
+  - DOMAIN-SUFFIX,daily-cloudcode-pa.googleapis.com,🧲 海外AI
+  - DOMAIN-SUFFIX,cloudaicompanion.googleapis.com,🧲 海外AI
+  - DOMAIN-SUFFIX,aicode.googleapis.com,🧲 海外AI
